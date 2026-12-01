@@ -174,7 +174,7 @@ jobs:
           unzip -l "$IPA_PATH" | head -40
 
       - name: Upload IPA artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: Sand2-ipa
           path: |
@@ -185,7 +185,7 @@ jobs:
 
       - name: Upload archive log on failure
         if: failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: Sand2-ipa-failure-logs
           path: |
